@@ -15,6 +15,8 @@ import DMPage from "./pages/DMPage.jsx";
 import FriendsPage from "./pages/FriendsPage.jsx";
 import BannedMembersPage from "./pages/BannedMembersPage.jsx";
 import LandingPage from "./pages/LandingPage.jsx";
+import ForgotPasswordPage from "./pages/ForgotPasswordPage.jsx";
+import ResetPasswordPage from "./pages/ResetPasswordPage.jsx";
 
 const PrivateRoute = ({ children }) => {
   const { user, loading } = useAuth();
@@ -53,6 +55,8 @@ const AppRoutes = () => (
     <Route path="/friends" element={<PrivateRoute><FriendsPage /></PrivateRoute>} />
     <Route path="/bans/:workspaceId" element={<PrivateRoute><BannedMembersPage /></PrivateRoute>} />
     <Route path="/" element={<LandingPage />} />
+    <Route path="/forgot-password" element={<ForgotPasswordPage />} />
+    <Route path="/reset-password" element={<ResetPasswordPage />} />  
   </Routes>
 );
 

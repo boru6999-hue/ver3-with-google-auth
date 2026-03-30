@@ -1116,9 +1116,10 @@ export const UserScalarFieldEnum = {
   id: 'id',
   email: 'email',
   username: 'username',
-  password: 'password',
   avatar: 'avatar',
-  lastSeen: 'lastSeen',
+  provider: 'provider',
+  googleId: 'googleId',
+  facebookId: 'facebookId',
   createdAt: 'createdAt',
   updatedAt: 'updatedAt'
 } as const
@@ -1256,8 +1257,10 @@ export const UserOrderByRelevanceFieldEnum = {
   id: 'id',
   email: 'email',
   username: 'username',
-  password: 'password',
-  avatar: 'avatar'
+  avatar: 'avatar',
+  provider: 'provider',
+  googleId: 'googleId',
+  facebookId: 'facebookId'
 } as const
 
 export type UserOrderByRelevanceFieldEnum = (typeof UserOrderByRelevanceFieldEnum)[keyof typeof UserOrderByRelevanceFieldEnum]
